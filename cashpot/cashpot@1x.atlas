@@ -1,0 +1,72 @@
+cashpot@1x.png
+	size: 3112, 1011
+	filter: Linear, Linear
+	scale: 0.5
+!sprites/glow_big
+	bounds: 1886, 248, 188, 196
+	rotate: 90
+cashpot/1/frame
+	bounds: 2084, 730, 599, 140
+cashpot/1/frame_active
+	bounds: 2084, 588, 599, 140
+cashpot/1/frame_background
+	bounds: 2, 7, 582, 104
+cashpot/1/frame_background_active
+	bounds: 732, 73, 568, 91
+cashpot/1/pad
+	bounds: 732, 166, 498, 125
+cashpot/2/frame
+	bounds: 2084, 446, 599, 140
+cashpot/2/frame_active
+	bounds: 2967, 411, 598, 140
+	rotate: 90
+cashpot/2/frame_background
+	bounds: 1302, 332, 582, 104
+cashpot/2/frame_background_active
+	bounds: 1302, 129, 573, 95
+cashpot/2/pad
+	bounds: 1302, 2, 498, 125
+cashpot/3/frame
+	bounds: 2084, 304, 599, 140
+cashpot/3/frame_active
+	bounds: 2825, 410, 599, 140
+	rotate: 90
+cashpot/3/frame_background
+	bounds: 1302, 226, 582, 104
+cashpot/3/frame_background_active
+	bounds: 1877, 129, 573, 95
+cashpot/3/pad
+	bounds: 1802, 2, 498, 125
+cashpot/4/frame
+	bounds: 2685, 304, 705, 138
+	rotate: 90
+cashpot/4/frame_active
+	bounds: 2, 113, 728, 178
+cashpot/4/frame_background
+	bounds: 1484, 872, 1142, 137
+cashpot/4/frame_background_active
+	bounds: 2, 293, 1180, 178
+cashpot/4/pad
+	bounds: 2302, 2, 498, 125
+cashpot/bg_portrait
+	bounds: 2, 473, 1480, 536
+cashpot/circle
+	bounds: 2967, 290, 119, 119
+cashpot/item
+	bounds: 2825, 272, 140, 136
+cashpot/pad
+	bounds: 1484, 438, 598, 432
+cor/circle
+	bounds: 2802, 32, 238, 238
+cor/glow_a
+	bounds: 1184, 361, 112, 110
+cor/note1
+	bounds: 586, 12, 99, 115
+	rotate: 90
+cor/note2
+	bounds: 2084, 228, 74, 85
+	rotate: 90
+cor/note3
+	bounds: 3042, 197, 68, 91
+pixel
+	bounds: 3109, 1008, 1, 1
